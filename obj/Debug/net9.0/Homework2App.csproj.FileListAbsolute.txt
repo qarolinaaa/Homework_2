@@ -1,0 +1,14 @@
+C:\Users\Karolina\Homework2App\Homework2App\bin\Debug\net9.0\Homework2App.exe
+C:\Users\Karolina\Homework2App\Homework2App\bin\Debug\net9.0\Homework2App.deps.json
+C:\Users\Karolina\Homework2App\Homework2App\bin\Debug\net9.0\Homework2App.runtimeconfig.json
+C:\Users\Karolina\Homework2App\Homework2App\bin\Debug\net9.0\Homework2App.dll
+C:\Users\Karolina\Homework2App\Homework2App\bin\Debug\net9.0\Homework2App.pdb
+C:\Users\Karolina\Homework2App\Homework2App\obj\Debug\net9.0\Homework2App.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Karolina\Homework2App\Homework2App\obj\Debug\net9.0\Homework2App.AssemblyInfoInputs.cache
+C:\Users\Karolina\Homework2App\Homework2App\obj\Debug\net9.0\Homework2App.AssemblyInfo.cs
+C:\Users\Karolina\Homework2App\Homework2App\obj\Debug\net9.0\Homework2App.csproj.CoreCompileInputs.cache
+C:\Users\Karolina\Homework2App\Homework2App\obj\Debug\net9.0\Homework2App.dll
+C:\Users\Karolina\Homework2App\Homework2App\obj\Debug\net9.0\refint\Homework2App.dll
+C:\Users\Karolina\Homework2App\Homework2App\obj\Debug\net9.0\Homework2App.pdb
+C:\Users\Karolina\Homework2App\Homework2App\obj\Debug\net9.0\Homework2App.genruntimeconfig.cache
+C:\Users\Karolina\Homework2App\Homework2App\obj\Debug\net9.0\ref\Homework2App.dll
